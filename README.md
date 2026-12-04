@@ -1,107 +1,74 @@
-<!-- ═══════════════════════════  TITLE SCREEN  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Nolann%20Seck&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Développeur%20Web%20%26%20Web%20Mobile&descAlignY=58&descSize=18&animation=fadeIn" alt="Nolann Seck — Développeur Web & Web Mobile" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://nohan-v2.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=620&lines=%E2%96%B6+PRESS+START+TO+CONTINUE;Nouvelle+qu%C3%AAte+%3A+trouver+une+alternance;Classe+%3A+D%C3%A9veloppeur+Web+%26+Mobile;Boss+vaincu+%3A+le+SEO+%E2%9C%94" alt="Press start">
-  </a>
-</p>
+# Nolann Seck
 
-<p align="center"><b>こんにちは !</b> Bienvenue sur ma page joueur 🎮</p>
+<a href="https://nohan-v2.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=560&lines=D%C3%A9veloppeur+web+%26+web+mobile;Next.js+%C2%B7+TypeScript+%C2%B7+Node.js;Des+sites+rapides%2C+accessibles+et+bien+r%C3%A9f%C3%A9renc%C3%A9s;En+recherche+d'alternance+ou+de+stage+%F0%9F%8E%AF" alt="Développeur web & web mobile">
+</a>
 
----
+Étudiant à **EDEN School** (titre RNCP niv. 5) · basé dans le **Val-de-Marne (94)**<br>
+Je cherche une **alternance** ou un **stage** en développement web en Île-de-France.
 
-## 🕹️ Fiche du personnage
+<a href="https://nohan-v2.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/nolann-seck"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:nolann.seck@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-```yaml
-joueur:        Nolann Seck  (alias Nohan)
-classe:        Développeur Web & Web Mobile
-guilde:        EDEN School · Titre RNCP niveau 5
-progression:   en formation en alternance · sept. 2026 → août 2027
-spawn_point:   Val-de-Marne (94) · Île-de-France · se déplace partout en transports
-compétences:   [ "SEO", "Accessibilité", "Performance", "UI soignée" ]
-quête_active:  Trouver une ALTERNANCE ou un STAGE en dev web  🎯
-rythme:        1 semaine école  ·  3 semaines entreprise
-hors_combat:   [ "jeux vidéo", "dessin", "musique", "high-tech", "culture japonaise" ]
-```
+</div>
 
 ---
 
-## 🗺️ Journal des quêtes
+### 🎯 Projet phare : [Valoroulette](https://valoroulette-six.vercel.app)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🟧 <a href="https://github.com/Nohan-V2/Valoroulette">Valoroulette</a></h3>
-      <sub><b>LÉGENDAIRE</b> · ⭐ mon projet préféré</sub>
-      <p>Un tirage au sort d'agents Valorant pour ne plus jamais hésiter avant une partie. Tu peux filtrer par rôle, verrouiller les agents un par un, puis lancer la roulette.</p>
-      <p>⚔️ <b>Boss vaincu : le SEO</b>. J'ai ajouté Open Graph, des données Schema.org, un sitemap dynamique et un manifest PWA.<br>
-      🛡️ Accessible au clavier, avec des attributs ARIA et un chargement optimisé.</p>
-      <p><b>Butin :</b> <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code></p>
-      <a href="https://valoroulette-six.vercel.app">▶ Jouer en ligne</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🟪 <a href="https://github.com/Nohan-V2/CS2-API">CS2-API</a></h3>
-      <sub><b>ÉPIQUE</b> · côté serveur</sub>
-      <p>Ma propre API REST qui fournit les statistiques des joueurs pros de Counter-Strike 2. On peut lister tous les joueurs, chercher par ID ou filtrer par équipe.</p>
-      <p>📜 Endpoints documentés, gestion des erreurs 404, réponses en JSON.</p>
-      <p><b>Butin :</b> <code>Node.js</code> <code>Express</code> <code>REST</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🟦 <a href="https://github.com/Nohan-V2/Nohan-V2.github.io">Portfolio</a></h3>
-      <sub><b>RARE</b> · ma vitrine</sub>
-      <p>Mon QG en ligne. La page d'accueil est animée avec GSAP et le formulaire de contact passe par EmailJS.</p>
-      <p><b>Butin :</b> <code>Next.js 15</code> <code>React 19</code> <code>Tailwind v4</code> <code>GSAP</code></p>
-      <a href="https://nohan-v2.vercel.app">▶ Visiter</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🟩 <a href="https://github.com/Nohan-V2/TP-connect-for-game">Puissance 4</a></h3>
-      <sub><b>RARE</b> · 100 % vanilla</sub>
-      <p>Le classique Puissance 4 dans le navigateur, en joueur contre joueur, avec un chrono par tour, un menu pause et une page de règles. Aucun framework, juste du JS.</p>
-      <p><b>Butin :</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-    </td>
-  </tr>
-</table>
+<a href="https://valoroulette-six.vercel.app">
+  <img src="https://raw.githubusercontent.com/Nohan-V2/Valoroulette/main/public/assets/img/preview.png" alt="Aperçu de Valoroulette" width="100%">
+</a>
+
+Le site tire au sort un agent Valorant pour ta prochaine partie. Tu peux filtrer par rôle et verrouiller les agents un par un. **[Essayer →](https://valoroulette-six.vercel.app)** · [Code](https://github.com/Nohan-V2/Valoroulette)
+
+- **Refonte complète** en Next.js 14 et TypeScript, avec des composants modulaires et un hook `useAgents`
+- **SEO**, la vraie difficulté du projet : Open Graph, données Schema.org, sitemap et robots.txt dynamiques, manifest PWA
+- **Accessibilité et performance** : ARIA, navigation au clavier, lazy loading, suivi avec Vercel Speed Insights
 
 ---
 
-## 🎒 Inventaire
+### 🧩 Autres projets
+
+| | Projet | En bref | Stack |
+|---|---|---|---|
+| 🔫 | [**CS2-API**](https://github.com/Nohan-V2/CS2-API) | API REST qui donne les stats des joueurs pros de CS2, avec des endpoints documentés | Node.js · Express |
+| 🌐 | [**Portfolio**](https://nohan-v2.vercel.app) | Mon site perso, animé avec GSAP, avec un formulaire de contact EmailJS | Next.js 15 · React 19 · Tailwind v4 |
+| 🔴 | [**Puissance 4**](https://github.com/Nohan-V2/TP-connect-for-game) | Puissance 4 dans le navigateur avec chrono par tour et menu pause, sans framework | HTML · CSS · JavaScript |
+
+---
+
+### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Front-end"><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mysql&theme=dark" alt="Back-end"><br>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,vscode&theme=dark" alt="Outils">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,express,php,laravel,mysql,docker,git,figma,vercel&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind, HTML, CSS, Node.js, Express, PHP, Laravel, MySQL, Docker, Git, Figma, Vercel">
 </p>
 
 ---
 
-## 📈 Statistiques du joueur
+### ⚡ Activité récente
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nohan-V2&show_icons=true&hide_border=true&theme=tokyonight&locale=fr" alt="Statistiques GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nohan-V2&layout=compact&hide_border=true&theme=tokyonight&locale=fr" alt="Langages les plus utilisés">
-</p>
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<details>
+<summary>🐍 <b>Mes contributions, mangées par un serpent</b></summary>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nohan-V2/Nohan-V2/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Nohan-V2/Nohan-V2/output/github-snake.svg" alt="Serpent qui mange le graphe de contributions" width="100%">
+</picture>
+</details>
 
 ---
 
-## 🤝 Mode coop
+<div align="center">
 
-> **Vous cherchez un alternant ou un stagiaire en développement web en Île-de-France ?**
-> Envoyez-moi une invitation, je rejoins le groupe. 🎮
+**Une alternance ou un stage en dev web à proposer ?** → [nolann.seck@gmail.com](mailto:nolann.seck@gmail.com)
 
-<p align="center">
-  <a href="mailto:nolann.seck@gmail.com"><img src="https://img.shields.io/badge/✉%20Envoyer%20une%20invitation-nolann.seck@gmail.com-bb9af7?style=for-the-badge&labelColor=1a1b27" alt="Email"></a><br>
-  <a href="https://linkedin.com/in/nolann-seck"><img src="https://img.shields.io/badge/LinkedIn-Nolann%20Seck-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn"></a>
-  <a href="https://nohan-v2.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nohan--v2.vercel.app-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b27" alt="Portfolio"></a>
-</p>
+<sub>Hors du code : jeux vidéo 🎮 · dessin ✏️ · musique 🎧 · culture japonaise 🗾 · Premier compte : <a href="https://github.com/Nohanime">@Nohanime</a></sub>
 
-<p align="center"><sub>💾 Sauvegarde précédente : <a href="https://github.com/Nohanime">@Nohanime</a> · またね !</sub></p>
-
-<!-- ═══════════════════════════  GAME OVER ? NON, CONTINUE  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=110&section=footer" alt="" width="100%">
-</p>
+</div>
